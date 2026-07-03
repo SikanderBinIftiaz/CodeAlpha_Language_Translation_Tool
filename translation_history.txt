@@ -1,0 +1,1 @@
+{'time': '2026-07-03 19:07:49', 'source': 'en', 'target': 'ur', 'original': 'HY MY NAME IS SIKANDER', 'translated': 'ہائے میرا نام سکندر ہے۔'}
